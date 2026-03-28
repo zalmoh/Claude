@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fiberlit Networks — Kenya's fastest fiber internet provider. Ultra-fast, reliable, and affordable broadband for homes and businesses." />
+  <title>Fiberlit Networks | Kenya's Fastest Fiber Internet</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">&#9889;</span>
+        <span class="logo-text">Fiberlit<span class="accent">Networks</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#plans">Plans</a>
+        <a href="#features">Why Us</a>
+        <a href="#coverage">Coverage</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+        <a href="#plans" class="btn btn-primary">Get Started</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">&#127472;&#127463; Proudly Kenyan</div>
+      <h1>Lightning-Fast Fiber<br /><span class="gradient-text">Internet in Kenya</span></h1>
+      <p class="hero-sub">Connect your home or business with speeds up to <strong>1 Gbps</strong>. No throttling, no data caps — just pure, uninterrupted connectivity.</p>
+      <div class="hero-cta">
+        <a href="#plans" class="btn btn-primary btn-lg">View Plans</a>
+        <a href="#coverage" class="btn btn-ghost btn-lg">Check Coverage</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">10K+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">99.9%</span>
+          <span class="stat-label">Uptime SLA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">1 Gbps</span>
+          <span class="stat-label">Max Speed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Support</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section class="plans" id="plans">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2>Simple, Transparent Plans</h2>
+        <p>No hidden fees. Cancel anytime. All plans include free installation and router.</p>
+      </div>
+
+      <div class="plans-toggle">
+        <button class="toggle-btn active" data-type="home">Home</button>
+        <button class="toggle-btn" data-type="business">Business</button>
+      </div>
+
+      <div class="plans-grid" id="plansGrid">
+
+        <!-- HOME PLANS -->
+        <div class="plan-card" data-category="home">
+          <div class="plan-name">Starter</div>
+          <div class="plan-speed">10 Mbps</div>
+          <div class="plan-price">
+            <span class="currency">KES</span>
+            <span class="amount">2,499</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">&#10003;</span> 10 Mbps Download</li>
+            <li><span class="check">&#10003;</span> 5 Mbps Upload</li>
+            <li><span class="check">&#10003;</span> Unlimited Data</li>
+            <li><span class="check">&#10003;</span> Free Installation</li>
+            <li><span class="check">&#10003;</span> Wi-Fi Router</li>
+            <li><span class="check">&#10003;</span> Email Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline plan-btn">Get Started</a>
+        </div>
+
+        <div class="plan-card popular" data-category="home">
+          <div class="popular-badge">Most Popular</div>
+          <div class="plan-name">Home Plus</div>
+          <div class="plan-speed">50 Mbps</div>
+          <div class="plan-price">
+            <span class="currency">KES</span>
+            <span class="amount">3,999</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">&#10003;</span> 50 Mbps Download</li>
+            <li><span class="check">&#10003;</span> 25 Mbps Upload</li>
+            <li><span class="check">&#10003;</span> Unlimited Data</li>
+            <li><span class="check">&#10003;</span> Free Installation</li>
+            <li><span class="check">&#10003;</span> Dual-Band Wi-Fi Router</li>
+            <li><span class="check">&#10003;</span> 24/7 Phone &amp; Chat Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary plan-btn">Get Started</a>
+        </div>
+
+        <div class="plan-card" data-category="home">
+          <div class="plan-name">Turbo</div>
+          <div class="plan-speed">100 Mbps</div>
+          <div class="plan-price">
+            <span class="currency">KES</span>
+            <span class="amount">5,999</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">&#10003;</span> 100 Mbps Download</li>
+            <li><span class="check">&#10003;</span> 50 Mbps Upload</li>
+            <li><span class="check">&#10003;</span> Unlimited Data</li>
+            <li><span class="check">&#10003;</span> Free Installation</li>
+            <li><span class="check">&#10003;</span> Tri-Band Wi-Fi 6 Router</li>
+            <li><span class="check">&#10003;</span> Priority 24/7 Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline plan-btn">Get Started</a>
+        </div>
+
+        <!-- BUSINESS PLANS (hidden by default) -->
+        <div class="plan-card hidden" data-category="business">
+          <div class="plan-name">SME</div>
+          <div class="plan-speed">50 Mbps</div>
+          <div class="plan-price">
+            <span class="currency">KES</span>
+            <span class="amount">8,999</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">&#10003;</span> 50 Mbps Symmetric</li>
+            <li><span class="check">&#10003;</span> Static IP Address</li>
+            <li><span class="check">&#10003;</span> Unlimited Data</li>
+            <li><span class="check">&#10003;</span> Free Installation</li>
+            <li><span class="check">&#10003;</span> Business-Grade Router</li>
+            <li><span class="check">&#10003;</span> Business Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline plan-btn">Get Started</a>
+        </div>
+
+        <div class="plan-card popular hidden" data-category="business">
+          <div class="popular-badge">Best Value</div>
+          <div class="plan-name">Business Pro</div>
+          <div class="plan-speed">200 Mbps</div>
+          <div class="plan-price">
+            <span class="currency">KES</span>
+            <span class="amount">18,999</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">&#10003;</span> 200 Mbps Symmetric</li>
+            <li><span class="check">&#10003;</span> 5 Static IP Addresses</li>
+            <li><span class="check">&#10003;</span> Unlimited Data</li>
+            <li><span class="check">&#10003;</span> Free Installation</li>
+            <li><span class="check">&#10003;</span> Managed Enterprise Router</li>
+            <li><span class="check">&#10003;</span> Dedicated Account Manager</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary plan-btn">Get Started</a>
+        </div>
+
+        <div class="plan-card hidden" data-category="business">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-speed">1 Gbps</div>
+          <div class="plan-price">
+            <span class="currency">KES</span>
+            <span class="amount">45,000</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">&#10003;</span> 1 Gbps Symmetric</li>
+            <li><span class="check">&#10003;</span> Dedicated IP Block</li>
+            <li><span class="check">&#10003;</span> Unlimited Data</li>
+            <li><span class="check">&#10003;</span> Free Installation</li>
+            <li><span class="check">&#10003;</span> Fully Managed Network</li>
+            <li><span class="check">&#10003;</span> 4-Hour SLA Response</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline plan-btn">Get Started</a>
+        </div>
+
+      </div>
+
+      <div class="plans-note">
+        <span>&#128247;</span> All plans support M-Pesa &amp; card payments &nbsp;&bull;&nbsp;
+        <span>&#128274;</span> No contracts — cancel anytime &nbsp;&bull;&nbsp;
+        <span>&#128197;</span> First month free on annual billing
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Why Fiberlit</span>
+        <h2>Built for Modern Kenya</h2>
+        <p>We've engineered our network from the ground up to deliver an experience you can count on.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">&#9889;</div>
+          <h3>Blazing Speeds</h3>
+          <p>Symmetrical fiber speeds mean uploads are just as fast as downloads. Stream, game, and video-call without interruption.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128274;</div>
+          <h3>99.9% Uptime</h3>
+          <p>Our redundant fiber backbone and 24/7 network operations center ensure your connection is always on when you need it.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128241;</div>
+          <h3>M-Pesa Payments</h3>
+          <p>Pay your bill instantly with M-Pesa, no bank needed. Automated reminders and receipts sent directly to your phone.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128736;</div>
+          <h3>Free Installation</h3>
+          <p>Our certified technicians handle everything — from fiber cabling to router setup — at zero cost to you.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128100;</div>
+          <h3>Local Support</h3>
+          <p>Our Kenyan support team is available 24/7 by phone, WhatsApp, and chat. We speak your language and understand your needs.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#127807;</div>
+          <h3>No Data Caps</h3>
+          <p>Stream 4K, download large files, and connect all your devices without worrying about data limits or throttling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COVERAGE -->
+  <section class="coverage" id="coverage">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Coverage</span>
+        <h2>Where We Operate</h2>
+        <p>We're rapidly expanding across Kenya. Check if we're in your area or join the waitlist.</p>
+      </div>
+      <div class="coverage-layout">
+        <div class="coverage-areas">
+          <div class="coverage-region">
+            <h3>&#127968; Nairobi &amp; Surroundings</h3>
+            <div class="area-tags">
+              <span class="area-tag live">Westlands</span>
+              <span class="area-tag live">Kilimani</span>
+              <span class="area-tag live">Karen</span>
+              <span class="area-tag live">Lavington</span>
+              <span class="area-tag live">Upperhill</span>
+              <span class="area-tag live">Parklands</span>
+              <span class="area-tag live">Kileleshwa</span>
+              <span class="area-tag live">Ruaka</span>
+              <span class="area-tag live">Gigiri</span>
+              <span class="area-tag live">Runda</span>
+              <span class="area-tag soon">Kasarani</span>
+              <span class="area-tag soon">Embakasi</span>
+              <span class="area-tag soon">Langata</span>
+            </div>
+          </div>
+          <div class="coverage-region">
+            <h3>&#127963; Mombasa &amp; Coast</h3>
+            <div class="area-tags">
+              <span class="area-tag live">Nyali</span>
+              <span class="area-tag live">Mombasa CBD</span>
+              <span class="area-tag live">Bamburi</span>
+              <span class="area-tag soon">Shanzu</span>
+              <span class="area-tag soon">Malindi</span>
+            </div>
+          </div>
+          <div class="coverage-region">
+            <h3>&#127961; Other Cities</h3>
+            <div class="area-tags">
+              <span class="area-tag live">Nakuru CBD</span>
+              <span class="area-tag live">Kisumu CBD</span>
+              <span class="area-tag soon">Eldoret</span>
+              <span class="area-tag soon">Thika</span>
+              <span class="area-tag soon">Nyeri</span>
+            </div>
+          </div>
+          <div class="coverage-legend">
+            <span class="legend-dot live"></span> Live
+            <span class="legend-dot soon"></span> Coming Soon
+          </div>
+        </div>
+        <div class="coverage-check">
+          <div class="check-box">
+            <h3>Check Your Address</h3>
+            <p>Enter your location to see if fiber is available at your home or office.</p>
+            <div class="address-form">
+              <input type="text" placeholder="Enter your estate or street name..." id="addressInput" />
+              <button class="btn btn-primary" onclick="checkCoverage()">Check Now</button>
+            </div>
+            <div id="coverageResult" class="coverage-result hidden"></div>
+            <p class="waitlist-text">Not in our coverage area? <a href="#contact">Join the waitlist</a> — we're expanding fast.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Testimonials</span>
+        <h2>Loved by Kenyans</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Switched from a different ISP and the difference is night and day. Video calls with my team are crystal clear and I never drop connection during meetings."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AK</div>
+            <div>
+              <strong>Amina Kariuki</strong>
+              <span>Freelance Designer, Westlands</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"As a small business owner I rely on fast internet daily. Fiberlit's Business Pro plan has been rock-solid for over a year. Customer support is incredible too."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">BM</div>
+            <div>
+              <strong>Brian Mwangi</strong>
+              <span>Tech Startup Founder, Kilimani</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Installation was done in under 2 hours. The technicians were professional and friendly. Paying via M-Pesa makes it so convenient. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">FO</div>
+            <div>
+              <strong>Faith Otieno</strong>
+              <span>Student, Nyali Mombasa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-text">
+          <span class="section-tag">About Us</span>
+          <h2>Kenya's Future-Ready ISP</h2>
+          <p>Founded in Nairobi, Fiberlit Networks was built with one mission: to give every Kenyan access to world-class internet connectivity. We believe fast, reliable internet is not a luxury — it's infrastructure that powers education, business, and opportunity.</p>
+          <p>Our 100% fiber-optic network is designed for the demands of modern digital life — from remote work and online learning to streaming and gaming. We're licensed by the <strong>Communications Authority of Kenya</strong> and committed to local investment and job creation.</p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <span class="highlight-num">2019</span>
+              <span class="highlight-label">Founded in Nairobi</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-num">15+</span>
+              <span class="highlight-label">Cities Covered</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-num">200+</span>
+              <span class="highlight-label">Kenyan Employees</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="about-card ac1">
+              <span class="ac-icon">&#127757;</span>
+              <span>Licensed by CA Kenya</span>
+            </div>
+            <div class="about-card ac2">
+              <span class="ac-icon">&#9889;</span>
+              <span>100% Fiber Optic</span>
+            </div>
+            <div class="about-card ac3">
+              <span class="ac-icon">&#127468;&#127463;</span>
+              <span>Kenyan Owned &amp; Operated</span>
+            </div>
+            <div class="about-card ac4">
+              <span class="ac-icon">&#127807;</span>
+              <span>Carbon Neutral by 2030</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Contact Us</span>
+        <h2>Get Connected Today</h2>
+        <p>Fill in the form and our team will get back to you within 24 hours.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" onsubmit="submitForm(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+254 7XX XXX XXX" required />
+            </div>
+            <div class="form-group">
+              <label for="location">Your Location / Estate</label>
+              <input type="text" id="location" placeholder="e.g. Kilimani, Nairobi" required />
+            </div>
+            <div class="form-group">
+              <label for="interest">I'm interested in</label>
+              <select id="interest" required>
+                <option value="">Select a plan type</option>
+                <option value="home">Home Internet</option>
+                <option value="business">Business Internet</option>
+                <option value="enterprise">Enterprise / Large Business</option>
+                <option value="other">Other Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message (optional)</label>
+              <textarea id="message" rows="4" placeholder="Any questions or additional info..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-full">Send Enquiry</button>
+          </form>
+          <div id="formSuccess" class="form-success hidden">
+            <span class="success-icon">&#10003;</span>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. Our team will contact you within 24 hours.</p>
+          </div>
+        </div>
+        <div class="contact-info">
+          <div class="info-item">
+            <span class="info-icon">&#128205;</span>
+            <div>
+              <strong>Head Office</strong>
+              <p>Westlands Business Park,<br />Waiyaki Way, Nairobi, Kenya</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">&#128222;</span>
+            <div>
+              <strong>Call / WhatsApp</strong>
+              <p>+254 700 123 456<br />Mon–Sun, 8am–8pm</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">&#128140;</span>
+            <div>
+              <strong>Email</strong>
+              <p>info@fiberlitnetworks.co.ke<br />support@fiberlitnetworks.co.ke</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">&#128241;</span>
+            <div>
+              <strong>M-Pesa Paybill</strong>
+              <p>Business Number: <strong>456789</strong><br />Account: Your phone number</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn">Twitter / X</a>
+            <a href="#" class="social-btn">Facebook</a>
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">&#9889;</span>
+            <span class="logo-text">Fiberlit<span class="accent">Networks</span></span>
+          </a>
+          <p>Connecting Kenya to the future, one fiber at a time.</p>
+          <p class="footer-license">Licensed by the Communications Authority of Kenya<br />Reg. No. CA/ISP/2019/0042</p>
+        </div>
+        <div class="footer-col">
+          <h4>Plans</h4>
+          <a href="#plans">Home Starter</a>
+          <a href="#plans">Home Plus</a>
+          <a href="#plans">Turbo</a>
+          <a href="#plans">Business Plans</a>
+          <a href="#plans">Enterprise</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About Us</a>
+          <a href="#coverage">Coverage Map</a>
+          <a href="#">Careers</a>
+          <a href="#">News</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#contact">Contact Us</a>
+          <a href="#">Help Center</a>
+          <a href="#">Speed Test</a>
+          <a href="#">Report Outage</a>
+          <a href="#">My Account</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Fair Use Policy</a>
+          <a href="#">SLA</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Fiberlit Networks Ltd. All rights reserved. Nairobi, Kenya.</p>
+        <p>Made with &#10084; in Kenya</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
